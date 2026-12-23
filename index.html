@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <meta name="description" content="Астананы жаңаша таны — қаладағы қызықты орындарға арналған тәуелсіз гид.">
+  <title>ASTANA GUIDE — Қаланы жаңаша таны</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span>ҚАЛАНЫ ЖАҢАША ТАНЫ</span><span>АСТАНА · QAZAQSTAN</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ASTANA GUIDE басты бет">
+      <span class="brand-mark">A<span>.</span></span>
+      <span class="brand-name">ASTANA<br><b>GUIDE</b></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Негізгі навигация">
+      <a href="#places">ОРЫНДАР</a>
+      <a href="#districts">БАҒЫТТАР</a>
+      <a href="#about">ЖОБА ТУРАЛЫ</a>
+    </nav>
+    <a class="header-cta" href="#places">ЗЕРТТЕУ <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Мәзірді ашу" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> CITY GUIDE · 01 / 2026</p>
+        <h1>Астана —<br><em>әр бұрышында</em><br>жаңа оқиға.</h1>
+        <p class="hero-description">Күнделікті көріп жүрген қалаңа басқа көзқараспен қара. Жаңа орындар, сәулет, мәдениет және демалысқа арналған шағын гид.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#places">Орындарды зерттеу <span>↗</span></a>
+          <a class="text-link" href="#about">Жоба туралы <span>↓</span></a>
+        </div>
+        <div class="hero-footnote"><span class="live-dot"></span> АСТАНАНЫ ӨЗ ЫРҒАҒЫҢМЕН ЗЕРТТЕ</div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu6jhy_cpOd9IyJ5wJeyvE1-rKXI90TloQFQ-8mBk-3g&s=10" alt="Қала сәулеті мен кешкі жарық" class="hero-image">
+        <div class="image-label"><span>51° 10′ N</span><span>71° 26′ E</span></div>
+        <div class="hero-stamp">YOUR<br>CITY,<br>YOUR<br>STORY.</div>
+      </div>
+      <div class="hero-bottom"><span>01 — ASTANA, KZ</span><span>ЖАҢА ЖЕРЛЕРДІ АШУҒА АРНАЛҒАН ГИД</span><span>↓ SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <section class="intro-strip" id="districts">
+      <p class="section-kicker">ҚАЛАНЫҢ ЕКІ БЕТІ</p>
+      <div class="district-grid">
+        <a class="district-card left-bank" href="#places" data-district-link="left">
+          <div><span class="district-number">01 / LEFT BANK</span><h2>Сол<br>жағалау<span>↗</span></h2></div>
+          <p>Заманауи сәулет, кең кеңістіктер және қаланың жаңа келбеті.</p>
+        </a>
+        <a class="district-card right-bank" href="#places" data-district-link="right">
+          <div><span class="district-number">02 / RIGHT BANK</span><h2>Оң<br>жағалау<span>↗</span></h2></div>
+          <p>Қаланың тарихы, таныс көшелер және ерекше атмосфера.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="places-section" id="places">
+      <div class="section-heading">
+        <div><p class="section-kicker">ТАП ӨЗІҢЕ ҰНАЙТЫН ОРЫНДЫ</p><h2>Қаланы <em>зертте.</em></h2></div>
+        <p class="section-note">Танымал нысандардан бастап, демалуға арналған орындарға дейін.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Орынды іздеу..." aria-label="Орынды іздеу"></label>
+        <div class="filter-list" role="group" aria-label="Орын санаты">
+          <button class="filter-chip active" data-filter="all">Барлығы</button>
+          <button class="filter-chip" data-filter="architecture">Сәулет</button>
+          <button class="filter-chip" data-filter="culture">Мәдениет</button>
+          <button class="filter-chip" data-filter="nature">Табиғат</button>
+        </div>
+      </div>
+      <div class="results-line"><span id="resultCount">08 ОРЫН</span><span>ASTANA / QAZAQSTAN</span></div>
+      <div class="places-grid" id="placesGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Бұл сұраныс бойынша орын табылмады. Басқа сөзбен іздеп көр.</p>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div>
+      <p>Қаланы тану — оның көшелерімен ғана емес, <em>оқиғаларымен</em> танысу.</p>
+      <span>ASTANA GUIDE · CITY NOTES</span>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image">
+        <img src="https://kaz.zakon.kz/pbi/WEBP/2023-12-20/file-29c9c1fc-5b94-4de1-b135-b2de1e05bf3a/800x450.webp" alt="Қала көшесінің көрінісі">
+        <span class="photo-caption">A CITY IN MOTION / 2026</span>
+      </div>
+      <div class="about-copy">
+        <p class="section-kicker">БҰЛ ЖОБА ТУРАЛЫ</p>
+        <h2>Астананы<br><em>басқаша</em><br>көруге бола ма?</h2>
+        <p>ASTANA GUIDE — қаладағы қызықты орындарды бір жерге жинап, оларды табуды жеңілдетуге арналған цифрлық гид. Жоба аясында ақпаратты зерттеу, веб-дизайн және сайт әзірлеу дағдылары қолданылады.</p>
+        <a class="text-link dark-link" href="mailto:hello@astanaguide.example">ҰСЫНЫС ЖІБЕРУ <span>↗</span></a>
+        <div class="about-meta"><span>INDEPENDENT CITY GUIDE</span><span>MADE WITH CURIOSITY</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="#home">ASTANA<span>.</span>GUIDE</a>
+    <p>Қаланы жаңаша таны.</p>
+    <div class="footer-bottom"><span>© 2026 ASTANA GUIDE · ОҚУ ЖОБАСЫ</span><a href="#home">ЖОҒАРЫҒА ↑</a><span>АСТАНА, ҚАЗАҚСТАН</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
